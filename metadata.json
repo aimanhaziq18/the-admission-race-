@@ -1,0 +1,5 @@
+{
+  "name": "The Admission Race",
+  "description": "A 2D multiplayer board game where players race to get admitted to their dream university by navigating tiles and managing attributes.",
+  "requestFramePermissions": []
+}
